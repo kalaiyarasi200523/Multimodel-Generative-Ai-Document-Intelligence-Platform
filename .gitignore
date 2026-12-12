@@ -1,0 +1,32 @@
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node & Frontend Build
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# Secrets & Environment
+.env
+backend/.env
+frontend/.env
+
+# Local Database, Uploads, Vector DB & Test Artifacts
+backend/storage/docusphere.db
+backend/storage/uploads/
+backend/storage/vectordb/
+backend/tests/.test_storage/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
