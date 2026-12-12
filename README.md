@@ -1,0 +1,1 @@
+# Multimodel-Generative-Ai-Document-Intelligence-Platform
